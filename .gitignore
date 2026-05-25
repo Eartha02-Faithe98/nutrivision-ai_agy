@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# SQLite Databases
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Node.js
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# IDEs & System files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+uploads/
+
+# User specified exclusions
+notes.md
+5.png
+
+# Environment and DB files
+backend/.env
+backend/nutrivision.db
+
